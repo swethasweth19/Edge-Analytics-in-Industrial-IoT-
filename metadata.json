@@ -1,0 +1,6 @@
+{
+  "name": "EdgePulse IIoT — Edge Analytics Workbench",
+  "description": "Interactive Industrial IoT edge analytics workbench featuring a live 50-tree Random Forest classifier, engineered mechanical features, 1 Hz virtual machine telemetry, and cloud-vs-edge bandwidth comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
